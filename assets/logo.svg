@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 1297 Small Shop Dashboard logo">
+  <rect width="256" height="256" rx="52" fill="#14100a"/>
+  <path d="M28 78 L44 34 H212 L228 78 Z" fill="#f5c518"/>
+  <path d="M74 34 L84 78 H112 L106 34 Z M150 34 L144 78 H172 L182 34 Z" fill="#241a08"/>
+  <path d="M28 78 a16 14 0 0 0 32 0 a16 14 0 0 0 32 0 a16 14 0 0 0 32 0 a16 14 0 0 0 32 0 a16 14 0 0 0 32 0 a16 14 0 0 0 40 0" fill="none" stroke="#b8860b" stroke-width="6"/>
+  <rect x="48" y="106" width="160" height="104" rx="14" fill="rgba(245,197,24,0.12)" stroke="#f5c518" stroke-width="7"/>
+  <path d="M76 182 A52 52 0 0 1 180 182" fill="none" stroke="#3a2c10" stroke-width="14" stroke-linecap="round"/>
+  <path d="M76 182 A52 52 0 0 1 164 140" fill="none" stroke="#f5c518" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="128" cy="182" r="9" fill="#fff7e0"/>
+</svg>
